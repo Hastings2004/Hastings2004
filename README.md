@@ -31,18 +31,20 @@ const hastings = {
   location:  "Lilongwe, Malawi 🇲🇼",
   education: "Pending graduate BSc in ICT — Mzuzu University",
   role:      "Full Stack Developer & Cybersecurity Enthusiast",
+  current:   "Software Development Intern — Elizabeth Glaser Pediatric AIDS Foundation",
 
   stack: {
-    frontend:  ["React.js", "Next.js", "Vue 3", "HTML5/CSS3", "JavaScript", "Blade"],
-    backend:   ["Laravel", "PHP", "Node.js", "Express.js", "Ruby on Rails (API-only)"],
-    mobile:    ["Flutter", "Dart", "React Native"],
-    databases: ["PostgreSQL", "MySQL", "MongoDB", "Firebase"],
-    orm:       ["Prisma", "Eloquent", "Active Record"],
-    security:  ["Ethical Hacking", "Network Security", "CCNA", "Cybersecurity", "Secure Architecture"],
-    devops:    ["Git/GitHub", "Docker", "Linux", "Vercel", "Render", "Postman"],
+    frontend:     ["React.js", "Next.js 14", "Vue 3", "TypeScript", "JavaScript", "Tailwind CSS", "Inertia.js", "HTML5/CSS3", "Blade"],
+    backend:      ["Laravel", "PHP", "Ruby on Rails (API-only)", "Node.js", "Express.js", "REST APIs", "Python"],
+    mobile:       ["Flutter", "Dart", "React Native", "Firebase"],
+    databases:    ["PostgreSQL", "MySQL", "MongoDB", "Firebase"],
+    orm:          ["Prisma", "Eloquent", "Active Record"],
+    security:     ["Ethical Hacking", "Network Security", "CCNA", "Digital Forensics", "Secure Architecture"],
+    integrations: ["Africa's Talking SMS/USSD", "PayChangu", "Socket.io", "JWT Auth", "Cloudinary"],
+    devops:       ["Git/GitHub", "Docker", "Linux", "Vercel", "Render", "Postman"],
   },
 
-  currentlyLearning: ["Ruby on Rails", "Vue 3", "React Native", "Clean Architecture in Flutter"],
+  currentlyLearning: ["Ruby on Rails", "Vue 3", "React Native", "Clean Architecture in Flutter", "Project Management"],
   openTo:            ["Internships", "Freelance", "Collaborative Projects"],
   portfolio:         "https://hastings-portfolio.vercel.app/",
 };
@@ -58,6 +60,7 @@ const hastings = {
 
 ![PHP](https://img.shields.io/badge/PHP-777BB4?style=for-the-badge&logo=php&logoColor=white)
 ![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
+![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white)
 ![Ruby](https://img.shields.io/badge/Ruby-CC342D?style=for-the-badge&logo=ruby&logoColor=white)
 ![Dart](https://img.shields.io/badge/Dart-0175C2?style=for-the-badge&logo=dart&logoColor=white)
 ![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
@@ -112,17 +115,21 @@ const hastings = {
 
 | Project | Description | Stack | Links |
 |--------|-------------|-------|-------|
-| 📦 **EGPAF Stock Management System** | Internship project for Elizabeth Glaser Pediatric AIDS Foundation — role-based permissions, stock approval workflow, expiry notifications, CSV/PDF exports | `Ruby on Rails (API)` `Vue 3` `PostgreSQL` | [![GitHub](https://img.shields.io/badge/-Repo-181717?logo=github)](https://github.com/Hastings2004) |
-| 🏢 **Mlumbwira Investments** | Client business website with full-stack architecture and database-driven content | `Next.js` `Node.js/Express` `PostgreSQL` `Prisma` |[![Live](https://img.shields.io/badge/-Live-00C853?logo=vercel)](https://mlumbwira-investiment.vercel.app/) [![GitHub](https://img.shields.io/badge/-Repo-181717?logo=github)](https://github.com/Hastings2004) |
-| 💻 **TKComputers** | Platform for a computer repair & electronics business in Lilongwe — custom navy/red/gold design system | `Next.js` `Vite` `React` `Node.js/Express` `Prisma` | [![Live](https://img.shields.io/badge/-Live-00C853?logo=vercel)](https://tk-computers.vercel.app/)  [![GitHub](https://img.shields.io/badge/-Repo-181717?logo=github)](https://github.com/Hastings2004) |
-| 🏫 **Campus Resource Booking System** | Web & mobile platform for managing university facilities with real-time booking and admin dashboard | `Laravel` `React` `Flutter` `MySQL` | [![GitHub](https://img.shields.io/badge/-Repo-181717?logo=github)](https://github.com/Hastings2004) |
+| 📦 **EGPAF Stock Management System** | Internship project for the Elizabeth Glaser Pediatric AIDS Foundation — role-based permissions, stock approval workflow, expiry notifications, CSV/PDF exports | `Ruby on Rails (API)` `Vue 3` `PostgreSQL` | [![GitHub](https://img.shields.io/badge/-Repo-181717?logo=github)](https://github.com/Hastings2004) |
+| ♿ **AccessAid — Accessibility Assistant** | Flutter app for users with hearing & vision challenges — offline OCR, text-to-speech, live captions, AI sound alerts (YAMNet), AI scene description, emergency SOS | `Flutter` `TensorFlow Lite` `Claude Vision API` `OCR / TTS` | [![GitHub](https://img.shields.io/badge/-Repo-181717?logo=github)](https://github.com/Hastings2004) |
+| 🚜 **Mlumbwira Investments** | Client site for a Lilongwe tractor & farm equipment dealer — import status tracking with SMS updates, product catalogue, admin portal, Cloudinary media | `Next.js 14` `Node.js/Express` `PostgreSQL + Prisma` `Africa's Talking SMS` | [![Live](https://img.shields.io/badge/-Live-00C853?logo=vercel)](https://mlumbwira-investiment.vercel.app/) [![GitHub](https://img.shields.io/badge/-Repo-181717?logo=github)](https://github.com/Hastings2004) |
+| 💻 **TKComputers Platform** | Client platform for a Lilongwe computer repair business — repair ticket tracking, device buy-back, JWT auth with refresh tokens, SMS notifications, PayChangu payments | `Next.js` `Tailwind` `Express + Prisma` `PayChangu` | [![Live](https://img.shields.io/badge/-Live-00C853?logo=vercel)](https://tk-computers.vercel.app/) [![GitHub](https://img.shields.io/badge/-Repo-181717?logo=github)](https://github.com/Hastings2004) |
+| 📡 **SafiriMesh — Network Monitoring** | Network monitoring & alert system — SNMP/ICMP device polling, real-time Socket.io dashboards, anomaly detection, scheduled reports, PWA support | `Node.js` `React` `PostgreSQL + Prisma` `Socket.io` | [![Live](https://img.shields.io/badge/-Live-00C853?logo=vercel)](https://safirimeshsystem.vercel.app) |
+| ⚙️ **Dynamic E-Workflow System (DEW)** | Workflow automation for Mzuzu University — role-based approvals, document routing, budget-linked workflows. Backend lead in a two-person team; deployed on the university intranet | `Laravel 12` `React + Inertia.js` `MySQL` | [![GitHub](https://img.shields.io/badge/-Repo-181717?logo=github)](https://github.com/Hastings2004) |
+| 🌾 **Mtengo Pa Msika — Farm Price Tracker** | USSD/SMS market price system for Malawian smallholder farmers — daily crop prices from any basic phone, no internet required | `Laravel` `Africa's Talking USSD/SMS` `MySQL` | [![GitHub](https://img.shields.io/badge/-Repo-181717?logo=github)](https://github.com/Hastings2004) |
+| 🏫 **Campus Resource Booking System** | Web & mobile platform for managing university facilities — real-time booking, admin dashboard, role-based access control | `Laravel` `React` `Flutter` `MySQL` | [![GitHub](https://img.shields.io/badge/-Repo-181717?logo=github)](https://github.com/Hastings2004) |
 | ⛪ **The Strategy-Led Church** | Production church website with events, sermons, and member tools — live deployed | `Laravel` `PHP/Blade` `MySQL` | [![Live](https://img.shields.io/badge/-Live-00C853?logo=vercel)](https://www.thestrategy-ledchurch.com/) [![GitHub](https://img.shields.io/badge/-Repo-181717?logo=github)](https://github.com/Hastings2004) |
-| 📚 **Kwera Digital Library** | Online library platform for Mzuzu University students with digital resource access | `Laravel` `MySQL` `PHP` | [![GitHub](https://img.shields.io/badge/-Repo-181717?logo=github)](https://github.com/Hastings2004) |
-| 🎵 **Music Streaming** | Full-stack music streaming app — Flutter Mobile App and React Web based client + Express/MongoDB backend with playlist management | `Flutter` `Express.js` `MongoDB` `Node.js` | [![Live](https://img.shields.io/badge/-Live-00C853?logo=vercel)](https://wise-streaming-app.vercel.app/) [![GitHub](https://img.shields.io/badge/-Repo-181717?logo=github)](https://github.com/Hastings2004) |
-| 🛒 **Online Marketing Platform** | E-commerce platform for vendors with inventory management and shopping cart | `PHP` `MySQL` `JavaScript` | [![GitHub](https://img.shields.io/badge/-Repo-181717?logo=github)](https://github.com/Hastings2004/Online-Marketing-Platform) |
-| 🔐 **RESTful API — Laravel Backend** | Professional JWT-authenticated API with resource management and best practices | `Laravel` `JWT` `MySQL` | [![GitHub](https://img.shields.io/badge/-Repo-181717?logo=github)](https://github.com/Hastings2004/RESTfull-API-backend-With-Laravel) |
-| 🛒 **Cloudimart E-Commerce** | Cloud-based groceries prototype — Next.js frontend + Laravel REST API | `Next.js` `Laravel` `REST API` | [![GitHub](https://img.shields.io/badge/-Repo-181717?logo=github)](https://github.com/Hastings2004) |
-| ⚙️ **Dynamic E-Workflow System** | Workflow automation for Mzuzu University — role-based approvals & document routing | `Laravel` `React` `MySQL` | [![Live](https://img.shields.io/badge/-Live-00C853?logo=vercel)](http://192.168.5.20:4747/) |
+| 🎵 **Wavefy Music Streaming** | Flutter mobile app and React web client with an Express.js/MongoDB backend — recommendations, range-request audio streaming, playlists, lyrics, equalizer | `Flutter` `React` `Express.js` `MongoDB` `Node.js` | [![Live](https://img.shields.io/badge/-Live-00C853?logo=vercel)](https://wise-streaming-app.vercel.app/) [![GitHub](https://img.shields.io/badge/-Repo-181717?logo=github)](https://github.com/Hastings2004) |
+| 📚 **Kwera Digital Library** | Online library platform giving Mzuzu University students digital access to academic resources and research materials | `Laravel` `MySQL` `PHP` | [![GitHub](https://img.shields.io/badge/-Repo-181717?logo=github)](https://github.com/Hastings2004) |
+| 🔐 **RESTful API — Laravel Backend** | JWT-authenticated API with resource management, versioning and best practices | `Laravel` `JWT` `MySQL` | [![GitHub](https://img.shields.io/badge/-Repo-181717?logo=github)](https://github.com/Hastings2004/RESTfull-API-backend-With-Laravel) |
+| 🛒 **Cloudimart E-Commerce** | Cloud-based groceries prototype — Next.js frontend + Laravel REST API | `Laravel` `Next.js` `REST API` | [![GitHub](https://img.shields.io/badge/-Repo-181717?logo=github)](https://github.com/Hastings2004) |
+| 🏪 **Online Marketing Platform** | E-commerce platform for vendors with inventory management and shopping cart | `PHP` `MySQL` `JavaScript` | [![GitHub](https://img.shields.io/badge/-Repo-181717?logo=github)](https://github.com/Hastings2004/Online-Marketing-Platform) |
+| 🪪 **Smart Driving License System** | Digital workflow for driving license records, applications and service operations — secure data handling, blockchain and AI | `PHP` `Blockchain` `Python` `MySQL` | [![GitHub](https://img.shields.io/badge/-Repo-181717?logo=github)](https://github.com/Hastings2004) |
 
 </div>
 
