@@ -17,7 +17,7 @@
 [![Email](https://img.shields.io/badge/Email-hastingschitenje81@gmail.com-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:hastingschitenje81@gmail.com)
 
 ![Profile Views](https://komarev.com/ghpvc/?username=Hastings2004&label=Profile+Views&color=00D9FF&style=flat-square)
-![Open to Work](https://img.shields.io/badge/Status-Open_to_Internships-00FF9D?style=flat-square)
+![Open to Work](https://img.shields.io/badge/Status-Open_to_Internships_%26_Freelance-00FF9D?style=flat-square)
 
 </div>
 
@@ -115,7 +115,7 @@ const hastings = {
 
 | Project | Description | Stack | Links |
 |--------|-------------|-------|-------|
-| 📦 **EGPAF Stock Management System** | Internship project for the Elizabeth Glaser Pediatric AIDS Foundation — role-based permissions, stock approval workflow, expiry notifications, CSV/PDF exports | `Ruby on Rails (API)` `Vue 3` `PostgreSQL` | [![GitHub](https://img.shields.io/badge/-Repo-181717?logo=github)](https://github.com/Hastings2004) |
+| 📦 **EGPAF Stock Management System** | Internship project for the Elizabeth Glaser Pediatric AIDS Foundation — role-based permissions, stock approval workflow, expiry notifications, CSV/PDF exports | `Ruby on Rails (API)` `Vue 3` `PostgreSQL` | [![GitHub](https://img.shields.io/badge/-Repo-181717?logo=github)](https://github.com/Hastings2004/EGPAF-STOCK-SYSTEM) |
 | ♿ **AccessAid — Accessibility Assistant** | Flutter app for users with hearing & vision challenges — offline OCR, text-to-speech, live captions, AI sound alerts (YAMNet), AI scene description, emergency SOS | `Flutter` `TensorFlow Lite` `Claude Vision API` `OCR / TTS` | [![GitHub](https://img.shields.io/badge/-Repo-181717?logo=github)](https://github.com/Hastings2004) |
 | 🚜 **Mlumbwira Investments** | Client site for a Lilongwe tractor & farm equipment dealer — import status tracking with SMS updates, product catalogue, admin portal, Cloudinary media | `Next.js 14` `Node.js/Express` `PostgreSQL + Prisma` `Africa's Talking SMS` | [![Live](https://img.shields.io/badge/-Live-00C853?logo=vercel)](https://mlumbwira-investiment.vercel.app/) [![GitHub](https://img.shields.io/badge/-Repo-181717?logo=github)](https://github.com/Hastings2004) |
 | 💻 **TKComputers Platform** | Client platform for a Lilongwe computer repair business — repair ticket tracking, device buy-back, JWT auth with refresh tokens, SMS notifications, PayChangu payments | `Next.js` `Tailwind` `Express + Prisma` `PayChangu` | [![Live](https://img.shields.io/badge/-Live-00C853?logo=vercel)](https://tk-computers.vercel.app/) [![GitHub](https://img.shields.io/badge/-Repo-181717?logo=github)](https://github.com/Hastings2004) |
@@ -163,13 +163,13 @@ const hastings = {
 | 📋 **Project Management Foundations** | LinkedIn Learning | Project Management | June 2026 |
 | 🔀 **CCNA: Switching, Routing & Wireless Essentials** | Mzuzu University / Cisco Networking Academy | Network Infrastructure | May 2026 |
 | 🌐 **CCNA: Introduction to Networks** | Mzuzu University / Cisco Networking Academy | Networking Fundamentals | May 2026 |
-| 🔐 **Cyber Threat Management** | Mzuzu University / Cisco | Threat Analysis | March 2026 |
+| 🔐 **Cyber Threat Management** | Mzuzu University / Cisco Networking Academy | Threat Analysis | March 2026 |
 | 📡 **Networking Essentials** | MAKATOB Academy / Cisco | Networking | January 2026 |
 | 🤖 **Cybersecurity in the Age of AI** | EC-Council | AI Security | December 2025 |
+| 🔒 **Cybersecurity Essentials** | Mzuzu University / Cisco Networking Academy | Security Fundamentals | November 2025 |
 | 🛡️ **Ethical Hacker** | Cisco Networking Academy | Offensive Security | October 2025 |
 | 🏆 **UNESCO Hackathon 2025** | UNESCO | Innovation | October 2025 |
-| 🔒 **Cybersecurity Essentials** | Mzuzu University / Cisco | Security Fundamentals | November 2025 |
-| 🌐 **Network Security** | Mzuzu University / Cisco | Network Defence | January 2025 |
+| 🌐 **Network Security** | Mzuzu University / Cisco Networking Academy | Network Defence | January 2025 |
 
 </div>
 
